@@ -231,6 +231,8 @@
 
 <?php include 'templates/portfolio-new.php'; ?>
 
+<?php include 'templates/article.php';?>
+
 <?php include 'templates/testimonials-new.php'; ?>
 
 <?php include 'templates/our-team.php'; ?>
